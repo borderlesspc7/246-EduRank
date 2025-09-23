@@ -1,9 +1,11 @@
+import { AppRoutes } from "./routes/AppRoutes";
+import { AuthProvider } from "./contexts/authContext";
+
 function App() {
   return (
-    <div className="app">
-      <h1>EduRank</h1>
-      <p>Ready for development</p>
-    </div>
+    <AuthProvider>
+      <AppRoutes />
+    </AuthProvider>
   );
 }
 

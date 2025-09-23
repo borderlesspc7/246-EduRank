@@ -1,14 +1,9 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { paths } from "./paths";
 import { ProtectedRoute } from "./ProtectedRoutes";
+import { LoginPage, RegisterPage } from "../pages";
 
 export const AppRoutes = () => {
-  function LoginPage() {
-    return <div>LoginPage</div>;
-  }
-  function RegisterPage() {
-    return <div>RegisterPage</div>;
-  }
   function DashboardPage() {
     return <div>DashboardPage</div>;
   }
